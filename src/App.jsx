@@ -17,7 +17,7 @@ export default App; */
 
 // Snack 2
 
-/* import useDate from "./useDate";
+/*  import useDate from "./useDate";
 
 function App() {
   const currentDate = useDate();
@@ -47,4 +47,4 @@ function App() {
   );
 }
 
-export default App;
+export default App; 
